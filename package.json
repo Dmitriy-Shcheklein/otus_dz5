@@ -1,0 +1,31 @@
+{
+  "name": "user-api-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js server with user API endpoints",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "load-data": "node scripts/load-data.js",
+    "load-test": "node scripts/load-test.js",
+    "failover-test": "node scripts/failover-test.js",
+    "performance-monitor": "node scripts/performance-monitor.js",
+    "setup-sync": "node scripts/setup-sync-replication.js",
+    "docker-up": "docker-compose up -d",
+    "docker-down": "docker-compose down",
+    "docker-logs": "docker-compose logs -f"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["nodejs", "express", "postgresql", "api"],
+  "author": "",
+  "license": "MIT"
+}
